@@ -5,7 +5,7 @@
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:00ff9c,100:0aa5ff&height=240&section=header&text=ANUJ%20SINGH&fontSize=70&fontColor=ffffff&fontAlignY=42&desc=IoT%20%E2%80%A2%20Cybersecurity%20%E2%80%A2%20Blockchain&descSize=22&descAlignY=66&animation=fadeIn" width="100%" alt="Anuj Singh header"/>
 
 <a href="https://github.com/udanuj07">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00FF9C&center=true&vCenter=true&width=700&lines=%3E+whoami+%E2%86%92+B.Tech+CSE+student;%3E+securing+the+Internet+of+Things;%3E+breaking+things+(ethically)+to+fix+them;%3E+building+trustless+systems+on+blockchain;%3E+always+learning%2C+always+shipping" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00FF9C&center=true&vCenter=true&width=700&lines=%3E+whoami+%E2%86%92+B.Tech+CSE+student;%3E+securing+the+Internet+of+Things;%3E+breaking+things+(ethically)+to+fix+them;%3E+Python+%2B+C%2B%2B+%7C+learning+Web3+security;%3E+always+learning%2C+always+shipping" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -18,7 +18,7 @@
 
 <img src="https://img.shields.io/badge/IoT-Security-00ff9c?style=flat-square&labelColor=0d1117"/>
 <img src="https://img.shields.io/badge/Ethical-Hacking-0aa5ff?style=flat-square&labelColor=0d1117"/>
-<img src="https://img.shields.io/badge/Smart-Contracts-00ff9c?style=flat-square&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/Python-C++-00ff9c?style=flat-square&labelColor=0d1117"/>
 <img src="https://img.shields.io/badge/Open_to-Collabs-0aa5ff?style=flat-square&labelColor=0d1117"/>
 
 </div>
@@ -35,9 +35,9 @@ anuj@iot-sec-lab:~$ neofetch
    │  ROLE     : B.Tech CSE        │
    │  SPECIAL  : IoT + CyberSec    │
    │             + Blockchain      │
+   │  LANGS    : Python, C++       │
    │  OS       : Linux / Kali      │
    │  SHELL    : bash + curiosity  │
-   │  UPTIME   : since day one     │
    │  STATUS   : [■■■■■■■■□□] 80%  │
    └──────────────────────────────┘
 
@@ -53,7 +53,8 @@ anuj@iot-sec-lab:~$ sudo ./hack-the-planet --ethically
 class Anuj:
     name      = "Anuj Singh"
     degree    = "B.Tech CSE (IoT & Cybersecurity incl. Blockchain)"
-    focus     = ["IoT Security", "Ethical Hacking", "Smart Contracts"]
+    languages = ["Python", "C++"]
+    focus     = ["IoT Security", "Ethical Hacking", "Blockchain Security"]
     mindset   = "Trust nothing. Verify everything."
     currently = "Building projects + sharpening offensive & defensive skills"
     open_to   = ["collabs", "internships", "CTF teams", "open source"]
@@ -84,17 +85,17 @@ flowchart LR
 
 <div align="center">
 
-**Languages**
+**Languages I code in**
 
-<img src="https://skillicons.dev/icons?i=py,c,cpp,java,js,ts,bash&theme=dark" alt="languages"/>
-
-**Web, IoT & Blockchain**
-
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,arduino,raspberrypi,solidity,ethereum&theme=dark" alt="web iot blockchain"/>
+<img src="https://skillicons.dev/icons?i=py,cpp&theme=dark" alt="languages"/>
 
 **Tools & Platforms**
 
-<img src="https://skillicons.dev/icons?i=linux,kali,git,github,docker,vscode,postman,wireshark&theme=dark" alt="tools"/>
+<img src="https://skillicons.dev/icons?i=linux,kali,git,github,vscode,wireshark,arduino,raspberrypi&theme=dark" alt="tools"/>
+
+**Learning next**
+
+<img src="https://skillicons.dev/icons?i=solidity,ethereum,bash&theme=dark" alt="learning next"/>
 
 </div>
 
@@ -110,8 +111,6 @@ flowchart LR
 <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/>
 <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white"/>
 <img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white"/>
-<img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white"/>
-<img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white"/>
 <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white"/>
 <img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white"/>
 
@@ -123,13 +122,25 @@ flowchart LR
 
 ```text
 Python            ████████░░  80%
-C / C++           ███████░░░  70%
+C++               ███████░░░  70%
 Networking        ███████░░░  70%
 Linux             ███████░░░  70%
 Ethical Hacking   ██████░░░░  60%
 IoT / Embedded    ██████░░░░  60%
-Solidity / Web3   █████░░░░░  50%
-Web Dev           ██████░░░░  60%
+Solidity / Web3   ██░░░░░░░░  20%  (just starting)
+```
+
+---
+
+## `~/where-my-time-goes`
+
+```mermaid
+pie showData
+    title Learning focus
+    "Cybersecurity" : 40
+    "IoT & Embedded" : 25
+    "Python & C++ practice" : 20
+    "Blockchain" : 15
 ```
 
 ---
@@ -159,14 +170,94 @@ Web Dev           ██████░░░░  60%
 <td width="33%" valign="top">
 
 ### ⛓️ Blockchain
-- Smart contracts (Solidity)
-- dApps & Web3 basics
+- Smart contracts (learning)
 - Cryptography fundamentals
-- Contract security
+- Web3 security basics
+- Contract vulnerabilities
 
 </td>
 </tr>
 </table>
+
+---
+
+## `~/games-to-level-up`
+
+> Hacking is best learned by playing. These are the games and wargames I use (or plan to use) to sharpen my skills.
+
+| 🎮 Game | 🎯 What it teaches | 🔗 Play |
+|---|---|---|
+| **OverTheWire: Bandit** | Linux command line & SSH basics | [overthewire.org](https://overthewire.org/wargames/bandit/) |
+| **picoCTF** | Beginner-friendly CTF challenges | [picoctf.org](https://picoctf.org) |
+| **TryHackMe** | Guided hacking rooms | [tryhackme.com](https://tryhackme.com) |
+| **Hack The Box** | Realistic pentest labs | [hackthebox.com](https://www.hackthebox.com) |
+| **PortSwigger Web Academy** | Web vulnerabilities (SQLi, XSS...) | [portswigger.net](https://portswigger.net/web-security) |
+| **Gandalf** | Tricking an AI (prompt injection) | [gandalf.lakera.ai](https://gandalf.lakera.ai) |
+| **Ethernaut** | Hacking Solidity smart contracts | [ethernaut.openzeppelin.com](https://ethernaut.openzeppelin.com) |
+| **CryptoZombies** | Learn Solidity by building a game | [cryptozombies.io](https://cryptozombies.io) |
+| **Damn Vulnerable DeFi** | Breaking DeFi contracts | [damnvulnerabledefi.xyz](https://www.damnvulnerabledefi.xyz) |
+| **CTFtime** | Find live CTF competitions | [ctftime.org](https://ctftime.org) |
+
+---
+
+## `~/cyber-cheatsheet`
+
+<details>
+<summary>🔎 Nmap quick commands</summary>
+
+```bash
+nmap -sV 192.168.1.0/24        # service/version scan (only on networks you own)
+nmap -p- <target>              # scan all ports
+nmap -A <target>               # OS + version + scripts
+```
+
+</details>
+
+<details>
+<summary>🐍 Python for hackers: tiny port checker</summary>
+
+```python
+import socket
+
+def is_open(host, port):
+    with socket.socket() as s:
+        s.settimeout(1)
+        return s.connect_ex((host, port)) == 0
+
+# Only test machines you own or have permission to test
+for p in (22, 80, 443):
+    print(p, "open" if is_open("127.0.0.1", p) else "closed")
+```
+
+</details>
+
+<details>
+<summary>🧠 CIA triad</summary>
+
+**Confidentiality** (keep it secret) · **Integrity** (keep it unchanged) · **Availability** (keep it up)
+
+</details>
+
+<details>
+<summary>🌐 Common ports to remember</summary>
+
+| Port | Service |
+|---|---|
+| 21 | FTP |
+| 22 | SSH |
+| 53 | DNS |
+| 80 / 443 | HTTP / HTTPS |
+| 445 | SMB |
+| 3389 | RDP |
+
+</details>
+
+<details>
+<summary>🏴 Quick quiz: what does XSS stand for? (click for answer)</summary>
+
+Cross-Site Scripting.
+
+</details>
 
 ---
 
@@ -175,25 +266,11 @@ Web Dev           ██████░░░░  60%
 ```mermaid
 timeline
     title Anuj's Cyber Journey
-    Foundation : Programming : Data Structures : Networking
-    Now : Ethical hacking : IoT security : Solidity
-    Next : CTF competitions : Smart contract audits : Bug bounty
+    Foundation : Python : C++ : Networking basics
+    Now : Ethical hacking : IoT security : Linux
+    Next : CTF competitions : Solidity : Smart contract security
     Goal : Security engineer : Secure IoT + Web3
 ```
-
----
-
-## `~/practice-grounds`
-
-<div align="center">
-
-<a href="https://tryhackme.com"><img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white"/></a>
-<a href="https://www.hackthebox.com"><img src="https://img.shields.io/badge/HackTheBox-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black"/></a>
-<a href="https://portswigger.net/web-security"><img src="https://img.shields.io/badge/PortSwigger_Academy-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/></a>
-<a href="https://ctftime.org"><img src="https://img.shields.io/badge/CTFtime-0aa5ff?style=for-the-badge&logoColor=white"/></a>
-<a href="https://cryptozombies.io"><img src="https://img.shields.io/badge/CryptoZombies-6c4cff?style=for-the-badge&logoColor=white"/></a>
-
-</div>
 
 ---
 
@@ -201,9 +278,9 @@ timeline
 
 | 🔭 Exploring | 🛠️ Building | 🎯 Aiming for |
 |---|---|---|
-| IoT attack surfaces | Security & IoT mini-projects | Strong CTF ranking |
-| Smart contract vulnerabilities | Blockchain dApp experiments | Internships in security |
-| Web & network pentesting | Home lab setup | Bug bounty first find |
+| IoT attack surfaces | Python security scripts | Strong CTF ranking |
+| Web & network pentesting | Security & IoT mini-projects | Internships in security |
+| Blockchain basics | Home lab setup | Bug bounty first find |
 
 ---
 
@@ -238,11 +315,12 @@ timeline
 ## `~/roadmap`
 
 ```diff
++ [x] Python & C++ fundamentals
 + [x] Core CS fundamentals
-+ [x] Programming & problem solving
-! [ ] Web / network pentesting      (in progress)
-! [ ] Solidity & smart-contract auditing (in progress)
-- [ ] IoT firmware reverse engineering
+! [ ] Web / network pentesting           (in progress)
+! [ ] CTF practice (picoCTF, TryHackMe)  (in progress)
+- [ ] Learn Solidity + Ethernaut
+- [ ] IoT firmware analysis
 - [ ] Bug bounty & CTF rankings
 - [ ] Open-source contributions
 ```
@@ -262,32 +340,11 @@ timeline
 </details>
 
 <details>
-<summary>💬 Ask me about</summary>
-
-IoT security · Ethical hacking basics · Getting started with Solidity · Balancing college with projects
-
-</details>
-
-<details>
 <summary>🔐 Security note</summary>
 
 Everything I practise is done ethically, on my own labs or authorised platforms.
 
 </details>
-
----
-
-## `~/quote-of-the-day`
-
-<div align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="quote"/>
-
-<br/>
-
-*"The only truly secure system is one that is powered off, cast in a block of concrete and sealed in a lead-lined room."*
-
-</div>
 
 ---
 
@@ -300,6 +357,10 @@ Everything I practise is done ethically, on my own labs or authorised platforms.
 <br/><br/>
 
 ⭐ *Like what you see? Follow me and let's build something secure together.* ⭐
+
+<br/>
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="quote"/>
 
 <br/>
 
