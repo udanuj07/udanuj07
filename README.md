@@ -12,8 +12,31 @@
 
 <img src="https://komarev.com/ghpvc/?username=udanuj07&label=PROFILE%20VIEWS&color=00ff9c&style=for-the-badge&labelColor=0d1117" alt="views"/>
 <img src="https://img.shields.io/github/followers/udanuj07?label=FOLLOWERS&style=for-the-badge&color=0aa5ff&labelColor=0d1117" alt="followers"/>
+<img src="https://img.shields.io/badge/STATUS-HACKING%20%26%20BUILDING-00ff9c?style=for-the-badge&labelColor=0d1117" alt="status"/>
 
 </div>
+
+---
+
+## `~/boot`
+
+```bash
+anuj@iot-sec-lab:~$ neofetch
+
+   ┌──────────────────────────────┐
+   │  USER     : Anuj Singh        │
+   │  ROLE     : B.Tech CSE        │
+   │  SPECIAL  : IoT + CyberSec    │
+   │             + Blockchain      │
+   │  OS       : Linux / Kali      │
+   │  SHELL    : bash + curiosity  │
+   │  UPTIME   : since day one     │
+   │  STATUS   : [■■■■■■■■□□] 80%  │
+   └──────────────────────────────┘
+
+anuj@iot-sec-lab:~$ sudo ./hack-the-planet --ethically
+[✔] Learning   [✔] Building   [✔] Securing   [ ] Sleeping
+```
 
 ---
 
@@ -54,6 +77,42 @@ class Anuj:
 
 ---
 
+## `~/security-toolkit`
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white"/>
+<img src="https://img.shields.io/badge/Nmap-0E83CD?style=for-the-badge&logo=nmap&logoColor=white"/>
+<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
+<img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/>
+<img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white"/>
+<img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white"/>
+<img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white"/>
+<img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white"/>
+<img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white"/>
+<img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white"/>
+
+</div>
+
+---
+
+## `~/skill-levels`
+
+```text
+Python            ████████░░  80%
+C / C++           ███████░░░  70%
+Networking        ███████░░░  70%
+Linux             ███████░░░  70%
+Ethical Hacking   ██████░░░░  60%
+IoT / Embedded    ██████░░░░  60%
+Solidity / Web3   █████░░░░░  50%
+Web Dev           ██████░░░░  60%
+```
+
+> Edit the bars any time to match where you really are. Honest numbers look best.
+
+---
+
 ## `~/focus-areas`
 
 <table>
@@ -90,6 +149,16 @@ class Anuj:
 
 ---
 
+## `~/currently`
+
+| 🔭 Exploring | 🛠️ Building | 🎯 Aiming for |
+|---|---|---|
+| IoT attack surfaces | Security & IoT mini-projects | Strong CTF ranking |
+| Smart contract vulnerabilities | Blockchain dApp experiments | Internships in security |
+| Web & network pentesting | Home lab setup | Bug bounty first find |
+
+---
+
 ## `~/github-stats`
 
 <div align="center">
@@ -100,6 +169,30 @@ class Anuj:
 <img src="https://streak-stats.demolab.com?user=udanuj07&theme=tokyonight&hide_border=true&background=0d1117&ring=00ff9c&fire=0aa5ff&currStreakLabel=00ff9c" alt="streak"/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=udanuj07&bg_color=0d1117&color=00ff9c&line=0aa5ff&point=ffffff&area=true&hide_border=true" alt="activity graph" width="100%"/>
+
+</div>
+
+---
+
+## `~/trophies`
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=udanuj07&theme=onedark&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" alt="trophies"/>
+
+</div>
+
+---
+
+## `~/snake-game`
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/udanuj07/udanuj07/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/udanuj07/udanuj07/output/github-snake.svg" />
+  <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/udanuj07/udanuj07/output/github-snake-dark.svg" />
+</picture>
 
 </div>
 
@@ -119,6 +212,20 @@ class Anuj:
 
 ---
 
+## `~/quote-of-the-day`
+
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="quote"/>
+
+<br/>
+
+*"The only truly secure system is one that is powered off, cast in a block of concrete and sealed in a lead-lined room."*
+
+</div>
+
+---
+
 ## `~/connect`
 
 <div align="center">
@@ -126,6 +233,10 @@ class Anuj:
 <a href="https://github.com/udanuj07"><img src="https://img.shields.io/badge/GitHub-udanuj07-0d1117?style=for-the-badge&logo=github&logoColor=00ff9c" /></a>
 
 <br/><br/>
+
+⭐ *Like what you see? Follow me and let's build something secure together.* ⭐
+
+<br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0aa5ff,50:00ff9c,100:0d1117&height=120&section=footer&text=Secure%20%E2%80%A2%20Connect%20%E2%80%A2%20Decentralise&fontSize=22&fontColor=0d1117&fontAlignY=65" width="100%" alt="footer"/>
 
