@@ -14,6 +14,13 @@
 <img src="https://img.shields.io/github/followers/udanuj07?label=FOLLOWERS&style=for-the-badge&color=0aa5ff&labelColor=0d1117" alt="followers"/>
 <img src="https://img.shields.io/badge/STATUS-HACKING%20%26%20BUILDING-00ff9c?style=for-the-badge&labelColor=0d1117" alt="status"/>
 
+<br/><br/>
+
+<img src="https://img.shields.io/badge/IoT-Security-00ff9c?style=flat-square&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/Ethical-Hacking-0aa5ff?style=flat-square&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/Smart-Contracts-00ff9c?style=flat-square&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/Open_to-Collabs-0aa5ff?style=flat-square&labelColor=0d1117"/>
+
 </div>
 
 ---
@@ -53,6 +60,22 @@ class Anuj:
 
     def motto(self):
         return "Connect devices. Secure them. Decentralise trust."
+```
+
+---
+
+## `~/the-big-picture`
+
+> Why these three fields together? Because the future is **connected devices** that must be **secure** and **trustworthy**.
+
+```mermaid
+flowchart LR
+    A[📡 IoT<br/>Billions of devices] -->|"data & control"| B[🔐 Cybersecurity<br/>Protect & defend]
+    B -->|"integrity & trust"| C[⛓️ Blockchain<br/>Decentralised proof]
+    C -->|"verifiable identity"| A
+    style A fill:#0d1117,stroke:#00ff9c,color:#fff
+    style B fill:#0d1117,stroke:#0aa5ff,color:#fff
+    style C fill:#0d1117,stroke:#00ff9c,color:#fff
 ```
 
 ---
@@ -109,8 +132,6 @@ Solidity / Web3   █████░░░░░  50%
 Web Dev           ██████░░░░  60%
 ```
 
-> Edit the bars any time to match where you really are. Honest numbers look best.
-
 ---
 
 ## `~/focus-areas`
@@ -149,6 +170,33 @@ Web Dev           ██████░░░░  60%
 
 ---
 
+## `~/learning-path`
+
+```mermaid
+timeline
+    title Anuj's Cyber Journey
+    Foundation : Programming : Data Structures : Networking
+    Now : Ethical hacking : IoT security : Solidity
+    Next : CTF competitions : Smart contract audits : Bug bounty
+    Goal : Security engineer : Secure IoT + Web3
+```
+
+---
+
+## `~/practice-grounds`
+
+<div align="center">
+
+<a href="https://tryhackme.com"><img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white"/></a>
+<a href="https://www.hackthebox.com"><img src="https://img.shields.io/badge/HackTheBox-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black"/></a>
+<a href="https://portswigger.net/web-security"><img src="https://img.shields.io/badge/PortSwigger_Academy-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/></a>
+<a href="https://ctftime.org"><img src="https://img.shields.io/badge/CTFtime-0aa5ff?style=for-the-badge&logoColor=white"/></a>
+<a href="https://cryptozombies.io"><img src="https://img.shields.io/badge/CryptoZombies-6c4cff?style=for-the-badge&logoColor=white"/></a>
+
+</div>
+
+---
+
 ## `~/currently`
 
 | 🔭 Exploring | 🛠️ Building | 🎯 Aiming for |
@@ -168,6 +216,9 @@ Web Dev           ██████░░░░  60%
 
 <img src="https://streak-stats.demolab.com?user=udanuj07&theme=tokyonight&hide_border=true&background=0d1117&ring=00ff9c&fire=0aa5ff&currStreakLabel=00ff9c" alt="streak"/>
 
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=udanuj07&theme=tokyonight" alt="profile details" width="48%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=udanuj07&theme=tokyonight" alt="repos per language" width="48%"/>
+
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=udanuj07&bg_color=0d1117&color=00ff9c&line=0aa5ff&point=ffffff&area=true&hide_border=true" alt="activity graph" width="100%"/>
 
 </div>
@@ -184,20 +235,6 @@ Web Dev           ██████░░░░  60%
 
 ---
 
-## `~/snake-game`
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/udanuj07/udanuj07/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/udanuj07/udanuj07/output/github-snake.svg" />
-  <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/udanuj07/udanuj07/output/github-snake-dark.svg" />
-</picture>
-
-</div>
-
----
-
 ## `~/roadmap`
 
 ```diff
@@ -209,6 +246,34 @@ Web Dev           ██████░░░░  60%
 - [ ] Bug bounty & CTF rankings
 - [ ] Open-source contributions
 ```
+
+---
+
+## `~/easter-eggs`
+
+<details>
+<summary>🥚 Fun facts about me (click to open)</summary>
+
+- 🧠 I treat every device as a puzzle to understand before I trust it.
+- 🔌 I like tiny computers more than big ones.
+- ⛓️ I think trust should be provable, not promised.
+- 🛡️ Favourite rule: **never test what you don't own or aren't allowed to.**
+
+</details>
+
+<details>
+<summary>💬 Ask me about</summary>
+
+IoT security · Ethical hacking basics · Getting started with Solidity · Balancing college with projects
+
+</details>
+
+<details>
+<summary>🔐 Security note</summary>
+
+Everything I practise is done ethically, on my own labs or authorised platforms.
+
+</details>
 
 ---
 
