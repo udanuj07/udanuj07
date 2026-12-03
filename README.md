@@ -5,7 +5,7 @@
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:00ff9c,100:0aa5ff&height=240&section=header&text=ANUJ%20SINGH&fontSize=70&fontColor=ffffff&fontAlignY=42&desc=IoT%20%E2%80%A2%20Cybersecurity%20%E2%80%A2%20Blockchain&descSize=22&descAlignY=66&animation=fadeIn" width="100%" alt="Anuj Singh header"/>
 
 <a href="https://github.com/udanuj07">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00FF9C&center=true&vCenter=true&width=700&lines=%3E+whoami+%E2%86%92+B.Tech+CSE+student;%3E+securing+the+Internet+of+Things;%3E+breaking+things+(ethically)+to+fix+them;%3E+Python+%2B+C%2B%2B+%7C+learning+Web3+security;%3E+always+learning%2C+always+shipping" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00FF9C&background=0D1117&center=true&vCenter=true&width=700&lines=%3E+whoami+%E2%86%92+B.Tech+CSE+student;%3E+securing+the+Internet+of+Things;%3E+breaking+things+(ethically)+to+fix+them;%3E+Python+%2B+C%2B%2B+%7C+learning+Web3+security;%3E+always+learning%2C+always+shipping" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -306,7 +306,7 @@ timeline
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=udanuj07&theme=onedark&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" alt="trophies"/>
+<img src="https://github-profile-trophy.vercel.app/?username=udanuj07&theme=onedark&margin-w=12&row=1&column=7" alt="trophies"/>
 
 </div>
 
